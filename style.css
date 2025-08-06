@@ -52,7 +52,7 @@ main {
 .hero-section {
     height: 77vh;
     width: 100%;
-    background-image: url('./66e1052cdca1e68cc52d070e8c9631aa_1736774712641.png');
+    background-image: url('./Assets/Images/66e1052cdca1e68cc52d070e8c9631aa_1736774712641.png');
     background-position: center;
     display: flex;
     /* align-items: center; */
@@ -60,7 +60,7 @@ main {
 
     .center {
         height: 90%;
-        width: 50%;
+        width: 51%;
         display: flex;
         align-items: center;
         justify-content: space-evenly;
@@ -73,6 +73,7 @@ main {
         font-weight: 700;
         line-height: 68.5714px;
         color: rgb(51, 51, 51);
+        margin-top: 60px;
     }
 
     button {
